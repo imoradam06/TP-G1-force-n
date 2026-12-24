@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire</title>
+    <link rel="stylesheet" href="../.css/employes.css">
+</head>
+<body>
+    <!-- le body du formulaire -->
+    <div class="corps">
+        <h3>FORMULAIRE</h3>
+        <!-- pour englober les champs -->
+        <div class="form">
+            <form action="#" method="get">
+                <div class="nom">
+                    <label for="nom et prenom">Nom et Prénom(s)</label>
+                    <input type="text" name="nom et prenom" class="input" placeholder="Ex.JEAN Beranger" required>
+                </div>
+                <!-- contact -->
+                 <div class="nom">
+                    <label for="contact">Contact</label>
+                    <input type="text" name="contact" class="input" placeholder="Ex.0125789633" required>
+                </div>
+                <!-- departement -->
+                 <div class="nom">
+                    <label for="departement">Département</label>
+                    <input type="text" name="departement" class="input" placeholder="Ex.Comptabilité" required>
+                </div>
+                <!-- poste -->
+                 <div class="nom">
+                    <label for="poste">Poste</label>
+                    <input type="text" name="poste" class="input" placeholder="Ex.Comptable" required>
+                </div>
+                <!-- salaire -->
+                 <div class="nom">
+                    <label for="salaire">Salaire</label>
+                    <input type="number" name="salaire" class="input" placeholder="Ex.250.000" required>
+            
+                </div>
+                <!-- selection de statut -->
+                 <div class="select">
+                    <select id="selection" name="selection">
+                        <label for="statut">Statut</label>
+                        <optgroup label="Statut">
+                            <option value="Actif">Actif</option>
+                            <option value="Inactif">Inactif</option>
+                            <option value="En congé">En congé</option>
+                        </optgroup>
+                    </select>
+
+                 </div>
+            </form>
+        </div><br>
+        <!-- bouton -->
+        <div class="button">
+        <button type="submit" id="1">Ajouter</button>
+        <button type="reset">Annuler</button>
+        </div>
+    </div>
+</body>
+</html>

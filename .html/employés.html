@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes employés</title>
+
+    <!-- le css -->
+     <style>
+        /* le titre */
+        h1{
+            color: rgb(18, 87, 133);
+            text-decoration: underline;
+            font-size:xxlarge;
+            display: block;
+            justify-content: center;
+        }
+        /* en tete */
+        .entete{
+            color: white;
+            background-color: rgb(18, 87, 133);
+            border: 1px solid rgb(18, 87, 133);
+            font-size: 25px;
+            font-weight: bold;
+            padding: 10px 10px;
+            margin: 10px;
+            width: 35px;
+
+        }
+        /* ligne */
+
+        button{
+            color: white;
+            background-color: blue;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+           width: 250px;
+           height: 40px;
+           
+        
+        }
+        button:hover{
+            background-color: rgb(10, 10, 117);
+        }
+        .tableau{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            margin: 20px;
+        }
+        .button{
+            display: flex;
+            justify-content: flex-end;
+            margin-right: 20px;
+        }
+        .titre{
+            display: flex;
+            justify-content: center;
+        }
+
+
+     </style>
+</head>
+<body style="background-color: rgba(220, 241, 255, 0.459);">
+    <div class="tableau">
+    <h1><div class="titre">TABLEAU RECAPITULATIF DES EMPLOYES</div></h1>
+    <table>
+
+        <!-- en tete -->
+        <thead class="entete">
+            <th>Nom et Prénoms</th>
+            <th>Contact</th>
+            <th>Département</th>
+            <th>Poste</th><
+            <th>Salaire</th>
+             <th>Statut</th>
+
+        </thead>
+
+        <!-- corps du tableau -->
+         <tbody style="border: none;">
+            <tr style="background-color: rgba(245, 245, 220, 0.534); margin: 10px; text-align: center; height: 35px; border: none" >
+                <td><b>AKIM Youss</b></td>
+                <td>0112236645</td>
+                <td>GRH</td>
+                <td>DRH</td>
+                <td>250.000</td>
+                <td style="color: rgb(0, 255, 64);">Actif</td>
+            </tr >
+             <tr style="background-color: rgba(220, 229, 245, 0.76);text-align: center; margin: 10px;  height: 35px; border: none">
+                <td><b>JEAN BOiké</b></td>
+                <td >01255836645</td>
+                <td>Maintenance</td>
+                <td>Chef Maintenance</td>
+                <td>150.000</td>
+                <td style="color: rgb(255, 0, 0);">Inactif</td>
+            </tr>
+              <tr style="background-color: rgba(245, 245, 220, 0.534); margin: 10px;  height: 35px; border: none; text-align: center;">
+                <td><b>BENOIT Firmain</b></td>
+                <td>012558356945</td>
+                <td>Maintenance</td>
+                <td>Assistant Maintenance</td>
+                <td>90.000</td>
+                <td style="color: rgb(255, 208, 0);">En congé</td>
+            </tr>
+              <tr style="background-color: rgba(220, 229, 245, 0.76); margin: 10px;text-align: center;  height: 35px; border: none;">
+                <td><b>SAMAD Djamiou</b></td>
+                <td>01255832595</td>
+                <td>Comptabilité</td>
+                <td>Chef Comptable</td>
+                <td>300.000</td>
+                <td style="color: rgb(0, 255, 64);">Actif</td>
+            </tr>
+             <tr style="background-color: rgba(245, 245, 220, 0.534);text-align: center; margin: 10px; height: 35px; border: none">
+                <td><b>SAMAD Soulé B.</b></td>
+                <td>01255782595</td>
+                <td>Comptabilité</td>
+                <td>Caissier</td>
+                <td>200.000</td>
+                <td style="color: rgb(0, 255, 64);">Actif</td>
+            </tr>
+             <tr style="background-color: rgba(220, 229, 245, 0.76); text-align: center; margin: 10px; height: 35px; border: none">
+                <td><b>YAN Diomande</b></td>
+                <td>01255532595</td>
+                <td>Direction</td>
+                <td>DG</td>
+                <td>500.000</td>
+                <td style="color: rgb(0, 255, 64);">Actif</td>
+            </tr>
+        
+         </tbody>
+    </table><br>
+    <div class="button">
+   <a href="formulaire.html" target="_blank"> <button type="submit" value="+ AJOUTER UN EMPLOYE">+ Ajouter un employé</button></a>
+    </div>
+    </div>
+</body>
+</html>
